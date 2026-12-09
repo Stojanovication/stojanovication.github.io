@@ -1,0 +1,41 @@
+:root {
+  color-scheme: light;
+  background: #f7f8fb;
+  color: #17283e;
+  font: 1.0625rem/1.65 system-ui, sans-serif;
+}
+
+main {
+  max-width: 40rem;
+  margin: clamp(2rem, 8vw, 6rem) auto;
+  padding: 0 1.25rem;
+}
+
+h1, h2 {
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(2rem, 7vw, 3.125rem);
+}
+
+h2 {
+  margin-top: 1.75rem;
+  font-size: 1.22rem;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.25rem;
+}
+
+a {
+  color: #174e82;
+  text-underline-offset: 0.16em;
+}
+
+a:focus-visible {
+  outline: 0.15rem solid #174e82;
+  outline-offset: 0.25rem;
+}
